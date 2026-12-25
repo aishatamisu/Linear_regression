@@ -113,26 +113,3 @@ Although the model was successfully developed and trained, its evaluation result
 The weak relationships between the available features and house prices may have contributed to the model's performance.
 
 The project provided practical experience in data exploration, preprocessing, model development, evaluation and visualisation.
-
-How to Run the Project
-
-1. Clone this repository:
-  
-   git clone 
-
-2. Install the required libraries:
-  
-   pip install pandas numpy matplotlib seaborn scikit-learn
-
-3. Open the Jupyter Notebook in Google Colab or Jupyter Notebook.
-
-4. Upload the housing dataset.
-
-5. Run the notebook cells sequentially to explore the data, train the model and evaluate its performance.
-
-Author
-Amisu Aishat
-
-[Your Name]
-
-Machine Learning Project – House Price Prediction using Linear Regression.
