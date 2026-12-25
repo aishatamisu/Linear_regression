@@ -87,7 +87,9 @@ The model was evaluated using three regression metrics:
 
 Evaluation Metric| Result
 Mean Absolute Error (MAE)| 243,241.98
+
 Mean Squared Error (MSE)| 78,321,466,146.03
+
 Root Mean Squared Error (RMSE)| 279,859.73
 
 The results indicate that the model produced considerable prediction errors.
